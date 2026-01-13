@@ -1,0 +1,20 @@
+syntax = "proto3";
+package fixbug;
+
+// 请求消息
+message LogRequest {
+  string msg = 1;
+  int32 level = 2;
+}
+
+// 响应消息
+message LogResponse {
+  bool success = 1;
+  string msg = 2;
+}
+
+// 定义RPC服务
+service LogService {
+  // rpc 函数名(请求消息) returns (响应消息)
+  rpc Login(LogRequest) returns (LogResponse);
+}

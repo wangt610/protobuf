@@ -1,0 +1,9 @@
+syntax="proto3";
+
+package fixbug;
+
+message ceshi{
+    bytes msg=1;
+    int32 age=2;
+    
+}
